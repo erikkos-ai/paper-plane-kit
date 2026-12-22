@@ -1,0 +1,16 @@
+1) THE SHOT LIST (type this first)
+
+I want a 30 second film in one single take. A girl throws a paper plane from her roof and it flies through the whole street to her grandfather. First, look up what Muse Video 2 can do. Then write me a shot list, second by second. Don't make any video yet.
+
+
+2) THE GREY PLAN (type this when you like the shot list. Blender has to be installed)
+
+Build this shot list as a simple grey 3D plan in Blender. Plain boxes for the houses, simple toy people, no textures. One camera, 30 seconds, 24 frames a second.
+Everything is grey, except the important things: the girl is yellow, the plane is red, the grandfather is blue and his window is orange. The plane must be easy to see in every picture until he opens it.
+Run Blender in the background with the Workbench engine, 1280x720.
+Take one picture at every time in the shot list and one halfway between. Look at them yourself, tell me what is wrong and fix it. Keep looking and fixing until every picture clearly shows what the shot list says.
+Then save it as a video with 24 frames a second.
+
+
+GOOD TO KNOW
+The first version is almost never right. Watch the video yourself and say what you don't like, in normal words. For example: "The street after the tram is empty, add cafes and people." This part costs no Higgsfield credits.

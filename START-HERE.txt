@@ -1,0 +1,52 @@
+PAPER PLANE - the plan, the pictures and every prompt
+
+WHAT IS IN HERE
+paper-plane.blend   the whole grey street with the camera flight. Open it in Blender (free, blender.org). Press the space bar to play.
+plan-videos/        the same plan as videos. This is what Muse Video 2 follows.
+pictures/           the finished pictures for the look
+prompts/            every prompt, in the order of the video
+
+WHAT YOU NEED
+- Claude Code (it is inside the Claude app, click "Code"). It needs a paid Claude plan.
+- A Higgsfield account, connected to Claude (higgsfield.ai/mcp).
+- Blender, only if you want to change the plan.
+
+MAKE THE FILM
+1. Put this folder on your computer and open it in Claude Code.
+2. Tell Claude:
+
+   "Make the film with Muse Video 2 on Higgsfield. References mode, 30 seconds, 720p, 16:9.
+   Video 1 is plan-videos/plan-30s.mp4.
+   Image 1 roof.jpg, image 2 market.jpg, image 3 window.jpg, image 4 grandpa-with-plane.jpg, image 5 drawing-in-his-hands.jpg, image 6 end-roof.jpg, all from the pictures folder.
+   The text is prompts/07-full-take-2.txt.
+   Tell me the price first and wait for my OK."
+
+The order of the pictures matters, because the text says "Image 1", "Image 2" and so on.
+Your film will not look exactly like mine. Muse makes a new version every time.
+
+WHICH FILES BELONG TO WHICH PROMPT
+04 test catch          video: test-catch-5s          images: roof, market, window, drawing
+05 tram, first try     video: test-tram-5s           images: roof, market, window, drawing  (the girl's arm showed up)
+05 tram, fixed         video: test-tram-5s           images: market
+06 full take 1         video: plan-30s               images: roof, market, window, drawing  (went wrong)
+07 full take 2         video: plan-30s               images: roof, market, window, grandpa-with-plane, drawing-in-his-hands, end-roof
+08 new ending          video 1: the last 6 seconds of YOUR take, cut right before the mistake
+                       video 2: plan-new-ending-9s   images: drawing-in-his-hands, end-roof
+09 christmas take      video: christmas-plan-23s     images: christmas-roof, christmas-market, christmas-window
+10 christmas ending    video 1: the last 6 seconds of YOUR christmas take
+                       video 2: plan-new-ending-9s   images: christmas-drawing-in-his-hands, christmas-end-roof
+
+(Full take 1 and the first two tests used an older version of the plan. It had a dark red plane that was further away. The videos in this folder are the fixed ones for the full film. The two test videos are the ones I used.)
+
+MAKE YOUR OWN STORY
+Open prompts/01-shot-list.txt and change the story in the first prompt. Then give Claude the second prompt, and it builds the grey plan for you. Or ask Claude to change paper-plane.blend to fit your shot list.
+
+THREE THINGS THAT SAVE CREDITS
+- Fix the plan first. That part costs no credits.
+- Test the hardest 5 seconds before you make the full take.
+- If you show Muse a person, that person can pop up anywhere. Only show who is in the shot, and write down who is there for every second.
+
+PRICES
+In December 2026 Muse Video 2 cost 1 credit per second on Higgsfield. That was a launch price. Let Claude check the price before you start.
+
+All people in the pictures are AI-made. Nobody here is real.

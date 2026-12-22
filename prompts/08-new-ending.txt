@@ -1,0 +1,26 @@
+FORMAT
+Continue Video 1 without any cut: the next 9 seconds of the same single take, same man, same window, same light.
+
+REFERENCES
+Video 1 is the film so far. Start exactly on its last frame and keep the camera moving smoothly.
+Video 2 is the motion guide for these 9 seconds. Copy its camera path, lens, framing and timing. Its plain shapes are only placeholders: blue figure with white head = the GRANDFATHER, white sheet = the drawing, green box down in the street = the tram, coloured slabs = market awnings, small yellow figure on the far roof = the GIRL. Never show the plain shapes.
+Image 1 is seconds 2-4: the view over the GRANDFATHER'S shoulder onto the crayon drawing in his old hands, with the whole street, the market awnings and the green tram far below. Copy the drawing exactly.
+Image 2 is seconds 8-9: the last picture of the film, the GIRL on her roof beside the rusty water tank.
+
+WHO IS IN THE PICTURE
+0-6 s: only the GRANDFATHER: white hair, short white beard, round glasses, navy blue knitted cardigan. Every hand and arm is his. 6-9 s: only the GIRL, about eight, brown bob haircut, bright yellow raincoat, facing the camera.
+
+SHOTS
+0.0-1.3 s: he unfolds the red paper plane into a flat white sheet with a drawing on its inside, while the camera glides around his shoulder.
+1.3-4.3 s: the camera rests over his shoulder and looks down at the drawing, large, sharp and still in his hands: a girl in yellow on a roof, a red paper plane, a sun, a grandfather in a window. He chuckles quietly. Behind the drawing, soft and far below, the street with the market and the green tram.
+4.3-6.1 s: the camera rises a little. He lowers the drawing, looks up and out along the whole street, raises his left arm high and waves. The street with its market lies long and deep in evening sun, and far away at its other end is the girl's roof.
+6.1-9.0 s: the camera zooms smoothly out of the window, over the whole street, all the way to the far roof at the other end, and ends still on Image 2: the girl in the yellow raincoat, clear and well visible beside the rusty water tank, laughing at the camera, jumping and waving with both arms.
+
+SOUND
+Paper unfolding, an old man's quiet chuckle, warm quiet room, evening birds, distant market; at 7 s a far-away girl's happy shout. No music, no words.
+
+PICTURE
+Photoreal live-action cinema, same grade as Video 1, spherical lens, natural motion blur, gentle film grain, late golden afternoon, real skin and cloth. 16:9, 24 fps.
+
+NEVER
+No cut, no dissolve, no shutter or wall passing in front of the lens. No girl in the room. No text, letters, numbers or logos. Faces and hands stay correct and human.
